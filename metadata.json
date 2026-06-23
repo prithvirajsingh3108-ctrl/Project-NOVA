@@ -1,0 +1,6 @@
+{
+  "name": "NOVA Mars Simulator",
+  "description": "Transform NOVA into an AI-powered autonomous space exploration simulator with procedural mission generation, real-time Gemini AI Commander feedback, galaxy mapping, scientific discovery logs, and debrief generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
